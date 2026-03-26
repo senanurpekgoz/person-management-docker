@@ -154,15 +154,3 @@ In case of a duplicate email entry, the API returns a 409 Conflict status:
 ![alt text](image-8.png)
 
 ![alt text](image-9.png)
-
-🔐 Environment Variables
-
-The application uses the following variables (provided in docker-compose.yml):
-
-DB_HOST: db
-
-DB_USER: postgres
-
-DB_PASSWORD: postgres
-
-DB_NAME: healthai_dev
